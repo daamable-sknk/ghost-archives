@@ -33254,7 +33254,37 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-11-29-02b9d271",
+      "source_type": "news",
+      "source_url": "https://www.kwnews.co.kr/article/20261129500238",
+      "source_title": "아카이브강원 창립전 12월5일 삼척서 개막",
+      "collected_at": "2026-11-29",
+      "published_at": "2026-11-29",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-11-28-12f8813e",
+      "source_type": "news",
+      "source_url": "https://www.vegannews.co.kr/news/article.html?no=412741",
+      "source_title": "주산지 민물가마우지 빗속 먹이활동, 국립공원 아카이브에 기록",
+      "collected_at": "2026-11-29",
+      "published_at": "2026-11-28",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-11-28T06:00:09.926880+00:00"
+  "last_fetched": "2026-11-29T05:16:44.883352+00:00"
 }
