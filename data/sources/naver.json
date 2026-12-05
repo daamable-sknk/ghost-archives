@@ -34349,7 +34349,67 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-05-da39b80a",
+      "source_type": "news",
+      "source_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890730",
+      "source_title": "[AGF ON_AIR] '블루 아카이브'가 그려낸 푸른빛 팬덤의 서사",
+      "collected_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-05-a979a4ec",
+      "source_type": "news",
+      "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091389",
+      "source_title": "맘스터치에서 만나는 블루 아카이브 산타 캐릭터…한정판 굿즈 구성은?",
+      "collected_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-05-406a2fe6",
+      "source_type": "news",
+      "source_url": "https://www.vegannews.co.kr/news/article.html?no=416750",
+      "source_title": "광주 ACC서 강석희 아카이브 600점 공개…10일 전시 개막",
+      "collected_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-04-47589dc1",
+      "source_type": "news",
+      "source_url": "https://www.inven.co.kr/webzine/news/?news=324242",
+      "source_title": "[포토] AGF 2026 블루 아카이브 굿즈 총정리, 선생님이 방문해야 할 부스...",
+      "collected_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-04T12:40:55.587274+00:00"
+  "last_fetched": "2026-12-05T05:46:57.624376+00:00"
 }
