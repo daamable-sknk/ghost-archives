@@ -4,7 +4,7 @@
     "description": "'아카이브'라는 단어의 용례 수집",
     "last_updated": "2026-12-11T13:22:56.955219+00:00",
     "total_count": 14271,
-    "reviewed_count": 10732
+    "reviewed_count": 10733
   },
   "items": [
     {
@@ -10923,8 +10923,8 @@
       "language": "en",
       "auto_collected": true,
       "reviewed": false,
-      "category": null,
-      "implied_meaning": null,
+      "category": "예술",
+      "implied_meaning": "디자이너의 창작물 모음",
       "note": null
     },
     {
