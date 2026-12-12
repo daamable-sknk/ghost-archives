@@ -35369,7 +35369,37 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-12-1ea202f7",
+      "source_type": "news",
+      "source_url": "https://www.cbci.co.kr/news/articleView.html?idxno=635718",
+      "source_title": "더블랙레이블, 창립 10주년 기념 아카이브 컬렉션 'THEBLACKLABEL X EDITION'...",
+      "collected_at": "2026-12-12",
+      "published_at": "2026-12-12",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-12-18dd35d8",
+      "source_type": "news",
+      "source_url": "https://www.abcn.kr/news/articleView.html?idxno=95585",
+      "source_title": "아카이빙북 '미궁의 설계자', 출간 직후 알라딘 예술·대중문화 베스트...",
+      "collected_at": "2026-12-12",
+      "published_at": "2026-12-12",
+      "keyword": "아카이빙",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-11T13:22:56.699962+00:00"
+  "last_fetched": "2026-12-12T13:27:41.248509+00:00"
 }
