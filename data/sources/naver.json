@@ -35399,7 +35399,52 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-13-537b92f3",
+      "source_type": "news",
+      "source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408491",
+      "source_title": "[핫게임] 넥슨 '블루 아카이브' 신규 스토리·캐릭터 추가…넷마블 '블...",
+      "collected_at": "2026-12-13",
+      "published_at": "2026-12-13",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-13-e016aba5",
+      "source_type": "news",
+      "source_url": "https://www.dynews.co.kr/news/articleView.html?idxno=878219",
+      "source_title": "무심천의 시간·기억 아카이브 사진전으로",
+      "collected_at": "2026-12-13",
+      "published_at": "2026-12-13",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-13-ef8d5aee",
+      "source_type": "news",
+      "source_url": "https://www.vegannews.co.kr/news/article.html?no=421524",
+      "source_title": "“옛 서울 버스와 시장 사진 어디서 찾지?” 서울사진아카이브 검색법",
+      "collected_at": "2026-12-13",
+      "published_at": "2026-12-13",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-12T13:27:41.248509+00:00"
+  "last_fetched": "2026-12-13T11:23:39.807750+00:00"
 }
