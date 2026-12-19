@@ -35984,7 +35984,67 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-18-db7e33bc",
+      "source_type": "news",
+      "source_url": "https://sports.khan.co.kr/article/202612181809003?pt=nv",
+      "source_title": "신문도 비행기를 띄웠다…하늘길에 도전한 경향신문[경향80년 아카이브...",
+      "collected_at": "2026-12-19",
+      "published_at": "2026-12-18",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-18-5046e09b",
+      "source_type": "news",
+      "source_url": "http://www.ktnews.com/news/articleView.html?idxno=151057",
+      "source_title": "[현장]밀로아카이브, 안국서 패션과 F&amp;B의 경계를 허물다",
+      "collected_at": "2026-12-19",
+      "published_at": "2026-12-18",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-18-4b2e8a34",
+      "source_type": "news",
+      "source_url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187891",
+      "source_title": "국립순천대, 19개 프로젝트 창작 과정까지 온라인 아카이브로 공개",
+      "collected_at": "2026-12-19",
+      "published_at": "2026-12-18",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-18-659a9109",
+      "source_type": "news",
+      "source_url": "https://www.ajunews.com/view/20261218150742168",
+      "source_title": "도쿄서 '홍길동' 만난다…日 국립영화아카이브 한국 애니 5편 상영",
+      "collected_at": "2026-12-19",
+      "published_at": "2026-12-18",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-18T03:43:59.827692+00:00"
+  "last_fetched": "2026-12-19T03:40:07.479483+00:00"
 }
