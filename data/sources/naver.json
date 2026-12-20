@@ -36044,7 +36044,37 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-19-41af46ef",
+      "source_type": "news",
+      "source_url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322404",
+      "source_title": "&quot;선생님, 아침입니다&quot;…블루 아카이브에 '모모콜' 업데이트",
+      "collected_at": "2026-12-20",
+      "published_at": "2026-12-19",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-19-37bff09b",
+      "source_type": "news",
+      "source_url": "https://www.abcn.kr/news/articleView.html?idxno=95803",
+      "source_title": "아카이빙북『미궁의 설계자』출간 기념 북토크·친필 사인회 성료",
+      "collected_at": "2026-12-20",
+      "published_at": "2026-12-19",
+      "keyword": "아카이빙",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-19T03:40:07.479483+00:00"
+  "last_fetched": "2026-12-20T03:24:56.296509+00:00"
 }
