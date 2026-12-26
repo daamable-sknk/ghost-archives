@@ -36749,7 +36749,37 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-26-b511831d",
+      "source_type": "news",
+      "source_url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408746",
+      "source_title": "넥슨 '블루 아카이브' IP 파워 전방위 확대",
+      "collected_at": "2026-12-26",
+      "published_at": "2026-12-26",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-25-7751de01",
+      "source_type": "news",
+      "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=156505",
+      "source_title": "올해 가장 사랑받은 여행지는?…한진트래블 '2026 트래블 아카이브' 진행",
+      "collected_at": "2026-12-26",
+      "published_at": "2026-12-25",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-25T04:23:13.039593+00:00"
+  "last_fetched": "2026-12-26T04:21:19.011075+00:00"
 }
