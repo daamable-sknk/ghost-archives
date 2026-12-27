@@ -36779,7 +36779,37 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-27-d605327e",
+      "source_type": "news",
+      "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099369",
+      "source_title": "대전시, 온라인 아카이브 '대전역사자료관' 개설…도서 116권 수록",
+      "collected_at": "2026-12-27",
+      "published_at": "2026-12-27",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-27-c2f594d7",
+      "source_type": "news",
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=792874",
+      "source_title": "한세엠케이 더 비 아카이브, 칵테일 바 엠엠에스와 이색 협업",
+      "collected_at": "2026-12-27",
+      "published_at": "2026-12-27",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-26T04:21:19.011075+00:00"
+  "last_fetched": "2026-12-27T03:59:29.148514+00:00"
 }
