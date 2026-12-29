@@ -37019,7 +37019,52 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-29-812ffcc8",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902650795",
+      "source_title": "[뉴공 아카이브]AI위원회: ‘돕는 역할’서 연구자, 엔지니어로… 2026년...",
+      "collected_at": "2026-12-29",
+      "published_at": "2026-12-29",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-29-238be8d0",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902647443",
+      "source_title": "[뉴공 아카이브]퍼니포: ‘조희대 탄핵심판’ 본격화… 첫 변론준비기일...",
+      "collected_at": "2026-12-29",
+      "published_at": "2026-12-29",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-29-bc5259d1",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902647036",
+      "source_title": "[뉴공 아카이브]주식아가방: 트럼프, “칩 통제법 서명 않을 것”… 발...",
+      "collected_at": "2026-12-29",
+      "published_at": "2026-12-29",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-28T04:29:26.388447+00:00"
+  "last_fetched": "2026-12-29T05:43:19.650678+00:00"
 }
