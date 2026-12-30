@@ -37064,7 +37064,67 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2026-12-30-57d472eb",
+      "source_type": "news",
+      "source_url": "https://www.newsis.com/view/NISX20261230_0003929356",
+      "source_title": "한국산악아카이브, 개통 5개월여 만에 130만명 접속 눈앞",
+      "collected_at": "2026-12-30",
+      "published_at": "2026-12-30",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-30-9a8bf1df",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902707564",
+      "source_title": "[뉴공 아카이브]청년위원회: 교복 입은 중고생들 ‘曺탄핵 규탄’… 정...",
+      "collected_at": "2026-12-30",
+      "published_at": "2026-12-30",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-30-9cf1d062",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902703621",
+      "source_title": "[뉴공 아카이브]퍼니포: ‘조희대 탄핵심판’ 변론준비기일 개시… 양측...",
+      "collected_at": "2026-12-30",
+      "published_at": "2026-12-30",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2026-12-30-9fef6159",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902701548",
+      "source_title": "[뉴공 아카이브]만국위원회: 트럼프, 쿠바 정권교체 노리나… 공습 배경...",
+      "collected_at": "2026-12-30",
+      "published_at": "2026-12-30",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-29T05:43:19.650678+00:00"
+  "last_fetched": "2026-12-30T04:43:45.543777+00:00"
 }
