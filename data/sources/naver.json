@@ -37274,7 +37274,67 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2027-01-01-8c11e49e",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902818396",
+      "source_title": "[뉴공 아카이브]퍼니포: 탄핵소추단, “감사원 답변서에 대법원장 격려...",
+      "collected_at": "2027-01-01",
+      "published_at": "2027-01-01",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2027-01-01-87108540",
+      "source_type": "news",
+      "source_url": "http://www.ddanzi.com/902817582",
+      "source_title": "[뉴공 아카이브]겸손NSC: 美 쿠바 침공 속 ’중견국 연대‘의 가치… 20...",
+      "collected_at": "2027-01-01",
+      "published_at": "2027-01-01",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2027-01-01-b9b9fe62",
+      "source_type": "news",
+      "source_url": "https://www.kmib.co.kr/article/20261231501800",
+      "source_title": "[미각 아카이브] 장수·풍요의 소망 담은 새해 첫 음식, 떡국",
+      "collected_at": "2027-01-01",
+      "published_at": "2027-01-01",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
+    },
+    {
+      "id": "ghost-2027-01-01-38ee28fe",
+      "source_type": "news",
+      "source_url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229909",
+      "source_title": "선생님과 센터장님께 전하는 새해 인사⋯ 넥슨게임즈 '블루 아카이브',...",
+      "collected_at": "2027-01-01",
+      "published_at": "2027-01-01",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2026-12-31T04:49:31.283861+00:00"
+  "last_fetched": "2027-01-01T05:05:43.774397+00:00"
 }
