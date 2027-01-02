@@ -37334,7 +37334,22 @@
       "category": null,
       "implied_meaning": null,
       "note": null
+    },
+    {
+      "id": "ghost-2027-01-01-8319eca6",
+      "source_type": "news",
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=794209",
+      "source_title": "크로커다일레이디, 파크골프 라인 '파크로'...나티, 아카이브 세일&amp;SS27 ...",
+      "collected_at": "2027-01-02",
+      "published_at": "2027-01-01",
+      "keyword": "아카이브",
+      "language": "ko",
+      "auto_collected": true,
+      "reviewed": false,
+      "category": null,
+      "implied_meaning": null,
+      "note": null
     }
   ],
-  "last_fetched": "2027-01-01T05:05:43.774397+00:00"
+  "last_fetched": "2027-01-02T04:38:48.492490+00:00"
 }
